@@ -1,5 +1,6 @@
 layout: sidebar
 style: light
+repository: bwasty/bwasty.github.io
 
 plugins:
   - jekyll-octicons
