@@ -1,0 +1,157 @@
+layout: sidebar
+style: light
+
+plugins:
+  - jekyll-octicons
+  - jekyll-github-metadata
+  - jemoji
+
+permalink: /:year/:month/:day/:title/
+
+defaults:
+  -
+    scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+projects:
+  sort_by: stars
+  limit: 12
+  exclude:
+    forks: false
+    projects:
+      - vulkano_guide
+      - vulkan-tutorial-hpp
+      - personal-website
+      - bwasty.github.io
+
+social_media:
+  linkedin: bwasty
+  stackoverflow: 2858790
+  twitter: BennyWasty
+  github: bwasty
+
+topics:
+  - name: Rust
+    web_url: https://github.com/topics/rust
+    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/rust/rust.png
+
+  - name: 3D Graphics
+    web_url: https://github.com/topics/3d
+    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/opengl/opengl.png
+
+  - name: WebGPU
+    web_url: https://github.com/topics/webgpu
+    image_url: https://raw.githubusercontent.com/nicbarker/webgpu-logo/main/icon-512.png
+
+  - name: glTF
+    web_url: https://github.com/topics/gltf
+    image_url: https://github.com/KhronosGroup/glTF/raw/main/specification/figures/gltf.png
+
+  - name: three.js
+    web_url: https://github.com/topics/threejs
+    image_url: https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg
+
+  - name: AI/Agents
+    web_url: https://github.com/topics/ai-agents
+
+  - name: TypeScript
+    web_url: https://github.com/topics/typescript
+    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png
+
+  - name: Python
+    web_url: https://github.com/topics/python
+    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png
+
+portfolio:
+  - name: particle-fluids
+    title: Particle Fluids
+    description: Real-time rendering of liquids from particles — 2012 master's thesis revived in 2026 with WebGPU.
+    repo_url: https://github.com/bwasty/particle-fluids
+    live_url: https://bwasty.github.io/particle-fluids/
+    tags:
+      - WebGPU
+      - three.js
+      - C++
+    year: 2012/2026
+
+  - name: perennial
+    title: Perennial
+    description: A walkable three.js prototype of a sacred meeting space — quiet courtyard, Zen hall, Shiva temple.
+    repo_url: https://github.com/bwasty/perennial
+    live_url: https://bwasty.github.io/perennial/
+    tags:
+      - three.js
+      - WebGL
+      - VR
+    year: 2026
+
+  - name: aum
+    title: AUM
+    description: A terse command language for working with coding agents — short words, your own definitions, one folder.
+    repo_url: https://github.com/bwasty/aum
+    live_url: https://bwasty.github.io/aum/
+    tags:
+      - Python
+      - AI/Agents
+    year: 2026
+
+  - name: lean-scan
+    title: lean-scan
+    description: Minimal analyzer for Lean 4 files — a text scan, no Lean needed.
+    repo_url: https://github.com/bwasty/lean-scan
+    tags:
+      - Shell
+      - Lean 4
+    year: 2026
+
+portfolio_graphics_rust:
+  title: Graphics in Rust
+  description: Tutorials and tools for learning graphics programming in Rust.
+  items:
+    - name: learn-opengl-rs
+      title: Learn OpenGL (Rust)
+      description: Rust port of the LearnOpenGL tutorials — follow along with the original C++ code in Rust.
+      repo_url: https://github.com/bwasty/learn-opengl-rs
+      tags:
+        - Rust
+        - OpenGL
+      year: 2017
+      stars: 1039
+
+    - name: vulkan-tutorial-rs
+      title: Vulkan Tutorial (Rust)
+      description: Rust version of vulkan-tutorial.com using Vulkano — learn Vulkan with safe, idiomatic Rust.
+      repo_url: https://github.com/bwasty/vulkan-tutorial-rs
+      tags:
+        - Rust
+        - Vulkan
+      year: 2018
+      stars: 751
+
+    - name: gltf-viewer
+      title: glTF Viewer
+      description: glTF 2.0 viewer written in Rust with OpenGL — renders all official sample models with the reference PBR shader.
+      repo_url: https://github.com/bwasty/gltf-viewer
+      live_url: https://bwasty.github.io/gltf-viewer/0.3.0/
+      tags:
+        - Rust
+        - OpenGL
+        - glTF
+      year: 2017
+      stars: 207
+
+  related:
+    - name: gltf-loader-ts
+      title: gltf-loader-ts
+      description: Engine-agnostic glTF 2.0 loader in TypeScript
+      repo_url: https://github.com/bwasty/gltf-loader-ts
+      stars: 57
+
+    - name: vulkan-tutorial-hpp
+      title: vulkan-tutorial-hpp
+      description: Following vulkan-tutorial.com using Vulkan-Hpp (C++)
+      repo_url: https://github.com/bwasty/vulkan-tutorial-hpp
+      stars: 53

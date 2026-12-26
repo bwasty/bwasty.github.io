@@ -1,0 +1,32 @@
+<h2 {% if site.style == 'dark' %}class="text-white" {% endif %}>Portfolio</h2>
+<p class="f4 mb-4 {% if site.style == 'dark' %}text-white{% else %}text-gray{% endif %}">Featured projects and demos.</p>
+
+<div class="d-sm-flex flex-wrap gutter-condensed mb-4">
+  {% for item in site.portfolio %}
+  <div class="col-sm-6 col-md-12 col-lg-6 col-xl-4 mb-3">
+    {% include portfolio-card.html item=item %}
+  </div>
+  {% endfor %}
+</div>
+
+{% if site.portfolio_graphics_rust %}
+<h3 {% if site.style == 'dark' %}class="text-white mt-5" {% else %}class="mt-5"{% endif %}>{{ site.portfolio_graphics_rust.title }}</h3>
+<p class="f4 mb-4 {% if site.style == 'dark' %}text-white{% else %}text-gray{% endif %}">{{ site.portfolio_graphics_rust.description }}</p>
+
+<div class="d-sm-flex flex-wrap gutter-condensed mb-4">
+  {% for item in site.portfolio_graphics_rust.items %}
+  <div class="col-sm-6 col-md-12 col-lg-6 col-xl-4 mb-3">
+    {% include portfolio-card.html item=item show_stars=true %}
+  </div>
+  {% endfor %}
+</div>
+
+{% if site.portfolio_graphics_rust.related %}
+<p class="f5 {% if site.style == 'dark' %}text-white{% else %}text-gray{% endif %}">
+  <strong>Related:</strong>
+  {% for related in site.portfolio_graphics_rust.related %}
+    <a href="{{ related.repo_url }}">{{ related.title }}</a> ({{ related.description }}){% unless forloop.last %} · {% endunless %}
+  {% endfor %}
+</p>
+{% endif %}
+{% endif %}
