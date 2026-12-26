@@ -25,7 +25,14 @@
 <p class="f5 {% if site.style == 'dark' %}text-white{% else %}text-gray{% endif %}">
   <strong>Related:</strong>
   {% for related in site.portfolio_graphics_rust.related %}
-    <a href="{{ related.repo_url }}">{{ related.title }}</a> ({{ related.description }}){% unless forloop.last %} · {% endunless %}
+    {% assign related_stars = nil %}
+    {% for repo in site.github.public_repositories %}
+      {% if repo.name == related.name %}
+        {% assign related_stars = repo.stargazers_count %}
+        {% break %}
+      {% endif %}
+    {% endfor %}
+    <a href="{{ related.repo_url }}">{{ related.title }}</a> ({{ related.description }}{% if related_stars %}, {{ related_stars }} stars{% endif %}){% unless forloop.last %} · {% endunless %}
   {% endfor %}
 </p>
 {% endif %}

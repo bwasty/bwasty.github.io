@@ -30,7 +30,7 @@ projects:
 social_media:
   linkedin: bwasty
   stackoverflow: 2858790
-  twitter: BennyWasty
+  twitter: benjamin_wasty
   github: bwasty
 
 topics:
@@ -44,11 +44,11 @@ topics:
 
   - name: WebGPU
     web_url: https://github.com/topics/webgpu
-    image_url: https://raw.githubusercontent.com/nicbarker/webgpu-logo/main/icon-512.png
+    image_url: /assets/images/webgpu.svg
 
   - name: glTF
     web_url: https://github.com/topics/gltf
-    image_url: https://github.com/KhronosGroup/glTF/raw/main/specification/figures/gltf.png
+    image_url: /assets/images/gltf.png
 
   - name: three.js
     web_url: https://github.com/topics/threejs
@@ -119,7 +119,6 @@ portfolio_graphics_rust:
         - Rust
         - OpenGL
       year: 2017
-      stars: 1039
 
     - name: vulkan-tutorial-rs
       title: Vulkan Tutorial (Rust)
@@ -129,7 +128,6 @@ portfolio_graphics_rust:
         - Rust
         - Vulkan
       year: 2018
-      stars: 751
 
     - name: gltf-viewer
       title: glTF Viewer
@@ -141,17 +139,14 @@ portfolio_graphics_rust:
         - OpenGL
         - glTF
       year: 2017
-      stars: 207
 
   related:
     - name: gltf-loader-ts
       title: gltf-loader-ts
       description: Engine-agnostic glTF 2.0 loader in TypeScript
       repo_url: https://github.com/bwasty/gltf-loader-ts
-      stars: 57
 
     - name: vulkan-tutorial-hpp
       title: vulkan-tutorial-hpp
       description: Following vulkan-tutorial.com using Vulkan-Hpp (C++)
       repo_url: https://github.com/bwasty/vulkan-tutorial-hpp
-      stars: 53
