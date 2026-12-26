@@ -1,0 +1,6 @@
+<a href="{{ post.url }}" class="d-block height-full no-underline">
+  <div class="github-component height-full text-left {% if site.style == 'dark' %}box-shadow{% else %}border border-gray-light{% endif %} bg-white rounded-1 p-3">
+    <p class="f4 lh-condensed link-gray-dark mb-0">{{ post.title }}</p>
+    <p class="text-gray mb-0 mt-1">{{ post.date | date: "%B %e, %Y" }}</p>
+  </div>
+</a>
