@@ -37,11 +37,11 @@ social_media:
 topics:
   - name: Rust
     web_url: https://github.com/topics/rust
-    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/rust/rust.png
+    image_url: /assets/images/rust.png
 
   - name: 3D Graphics
     web_url: https://github.com/topics/3d
-    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/opengl/opengl.png
+    image_url: /assets/images/opengl.png
 
   - name: WebGPU
     web_url: https://github.com/topics/webgpu
@@ -53,18 +53,19 @@ topics:
 
   - name: three.js
     web_url: https://github.com/topics/threejs
-    image_url: https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg
+    image_url: /assets/images/threejs.svg
 
   - name: AI/Agents
     web_url: https://github.com/topics/ai-agents
+    image_url: /assets/images/ai-agents.svg
 
   - name: TypeScript
     web_url: https://github.com/topics/typescript
-    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png
+    image_url: /assets/images/typescript.png
 
   - name: Python
     web_url: https://github.com/topics/python
-    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png
+    image_url: /assets/images/python.png
 
 portfolio:
   - name: particle-fluids
