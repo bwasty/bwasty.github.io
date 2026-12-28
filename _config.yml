@@ -102,7 +102,7 @@ portfolio:
 
   - name: lean-scan
     title: lean-scan
-    description: Minimal analyzer for Lean 4 files — a text scan, no Lean needed.
+    description: "One shell script that counts lines, theorems and obvious holes in Lean 4 files, without needing Lean. Tried on the Riemann hypothesis: 17.4 million lines in the original, 479,645 in the community version. Proof by Levent Alpöge."
     repo_url: https://github.com/bwasty/lean-scan
     tags:
       - Shell
